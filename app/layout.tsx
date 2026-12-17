@@ -15,7 +15,7 @@ const serif = Instrument_Serif({
 export const metadata: Metadata = {
   title: "Amitoz Jatana — Software Engineer",
   description:
-    "Amitoz Jatana is a Toronto-based software engineer building dependable systems, thoughtful products, and practical automation. Incoming at DoorDash.",
+    "Amitoz Jatana is a Toronto-based software engineer building dependable systems, thoughtful products, and practical automation. Currently at DoorDash.",
   openGraph: {
     title: "Amitoz Jatana — Software Engineer",
     description: "Building dependable systems and thoughtful products.",

@@ -22,21 +22,21 @@ export type Role = {
   summary: string;
   highlights?: string[];
   stack?: string[];
-  upcoming?: boolean;
+  current?: boolean;
 };
 
 export const roles: Role[] = [
   {
     id: "doordash",
-    period: "Dec 2026 —",
-    type: "Incoming",
+    period: "Dec 2026 — Now",
+    type: "Current",
     company: "DoorDash",
     logo: doordashLogo,
     title: "Software Engineer, Product Engineering",
     location: "Toronto",
     summary:
-      "Joining as a backend engineer to build the systems behind products millions of people rely on every day.",
-    upcoming: true,
+      "Backend engineer building the systems behind products millions of people rely on every day.",
+    current: true,
   },
   {
     id: "rbc-ft",

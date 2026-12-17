@@ -76,7 +76,7 @@ export default function Home() {
           <div className="hero-copy">
             <a className="pill hero-in" href="#experience" style={d(0)}>
               <span className="pulse" aria-hidden="true" />
-              Joining DoorDash · Product Engineering
+              Now at DoorDash · Product Engineering
               <span className="pill-arrow" aria-hidden="true">→</span>
             </a>
             <h1 className="hero-title">
@@ -85,7 +85,7 @@ export default function Home() {
               <span className="hero-line hero-in" style={d(3)}>products<span className="accent">.</span></span>
             </h1>
             <p className="hero-lede hero-in" style={d(4)}>
-              I&apos;m <strong>Amitoz Jatana</strong>, a software engineer in Toronto. I turn slow, manual workflows into
+              I&apos;m <strong>Amitoz Jatana</strong>, a software engineer at DoorDash in Toronto. I turn slow, manual workflows into
               reliable software — from data pipelines at RBC to AI tools that give people their time back.
             </p>
             <div className="hero-actions hero-in" style={d(5)}>
@@ -130,8 +130,8 @@ export default function Home() {
                 gives people their time back.
               </p>
               <p>
-                My experience spans enterprise engineering at RBC, public service with the Government of Ontario, and the next
-                chapter in Product Engineering at DoorDash. I care about how systems work under the hood, and how they feel to the
+                My experience spans enterprise engineering at RBC, public service with the Government of Ontario, and now
+                Product Engineering at DoorDash. I care about how systems work under the hood, and how they feel to the
                 people using them.
               </p>
               <div className="story-links">
@@ -151,8 +151,8 @@ export default function Home() {
             <article className="card card-now glow" data-reveal style={d(2)}>
               <p className="card-label">Right now</p>
               <ol className="now-list">
-                <li><span className="now-dot done" /><span>Wrapping up at <b>RBC</b></span><small>Nov 2026</small></li>
-                <li><span className="now-dot live" /><span>Starting at <b>DoorDash</b></span><small>Dec 2026</small></li>
+                <li><span className="now-dot live" /><span>Engineering at <b>DoorDash</b></span><small>Since Dec 2026</small></li>
+                <li><span className="now-dot done" /><span>Previously at <b>RBC</b></span><small>2024 — 2026</small></li>
                 <li><span className="now-dot" /><span>Building side projects with <b>AI</b></span><small>Always</small></li>
               </ol>
             </article>
@@ -171,7 +171,7 @@ export default function Home() {
 
           <div className="roles" data-reveal>
             {roles.map((role, i) => (
-              <details className={`role${role.upcoming ? " is-upcoming" : ""}`} name="roles" key={role.id} open={i === 1}>
+              <details className={`role${role.current ? " is-current" : ""}`} name="roles" key={role.id} open={i === 1}>
                 <summary>
                   <span className="role-period">{role.period}</span>
                   <span className="role-main">
@@ -183,7 +183,7 @@ export default function Home() {
                       <span>{role.title}</span>
                     </span>
                   </span>
-                  <span className={`role-type${role.upcoming ? " is-live" : ""}`}>{role.type}</span>
+                  <span className={`role-type${role.current ? " is-live" : ""}`}>{role.type}</span>
                   <span className="role-toggle" aria-hidden="true" />
                 </summary>
                 <div className="role-body">

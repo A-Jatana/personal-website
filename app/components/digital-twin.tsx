@@ -8,7 +8,7 @@ const suggestions = [
   "What did you build at RBC?",
   "Tell me about your education",
   "What projects have you worked on?",
-  "What will you do at DoorDash?",
+  "What do you work on at DoorDash?",
 ];
 
 export default function DigitalTwin() {

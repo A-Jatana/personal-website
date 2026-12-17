@@ -7,7 +7,7 @@ const DIGITAL_TWIN_PROFILE = `You are Amitoz Jatana's Digital Twin, an AI assist
 PROFILE
 Name: Amitoz Jatana.
 Location: Toronto, Canada.
-Current career transition: Incoming Backend Software Engineer in Product Engineering at DoorDash, starting December 2026.
+Current role: Backend Software Engineer in Product Engineering at DoorDash, Toronto, since December 2026.
 
 EDUCATION
 University of Toronto, September 2021 to April 2026.
